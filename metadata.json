@@ -1,0 +1,8 @@
+{
+  "name": "Vạn Lực Tools — Thiết Bị & Công Cụ Kỹ Thuật Chính Hãng",
+  "description": "Cửa hàng trực tuyến chuyên cung cấp máy khoan, máy mài, thiết bị đo lường laser, máy rửa xe và dụng cụ cầm tay chính hãng với danh mục trực quan và tư vấn kỹ thuật thông minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
